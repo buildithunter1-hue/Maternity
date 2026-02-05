@@ -62,3 +62,6 @@ The app is deployed at:
 ## License
 
 MIT
+
+---
+*Last verified: February 2026*
